@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-06-20T18:32:25.786471+00:00",
+  "coverage": {
+    "line_coverage_pct": 99.01,
+    "lines_covered": 300,
+    "lines_total": 303,
+    "all_tests_passed": true,
+    "run_time_seconds": 0.4
+  },
+  "cyclomatic_complexity": {
+    "avg_complexity": 2.49,
+    "max_complexity": 15,
+    "function_count": 39
+  },
+  "mutation": {
+    "mutation_score_pct": 73.84,
+    "killed": 206,
+    "survived": 73,
+    "suspicious": 2,
+    "timeout": 0,
+    "skipped": 0,
+    "denominator_used": 279,
+    "run_time_seconds": 74.0
+  }
+}

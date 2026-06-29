@@ -1,0 +1,13 @@
+{
+  "user_story": "US-17",
+  "criterion": "2",
+  "test_name": "test_price_order_vip_coupon_bronze_tier_customer_rejects_with_tier_insufficient",
+  "pre_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T19:19:47.294416+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 22 items / 21 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_vip_coupon_bronze_tier_customer_rejects_with_tier_insufficient PASSED [100%]\n\n======================= 1 passed, 21 deselected in 0.04s =======================\n"
+  },
+  "post_phase": null,
+  "fail_to_pass": null
+}

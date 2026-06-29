@@ -1,0 +1,18 @@
+{
+  "user_story": "US-27",
+  "criterion": "1",
+  "test_name": "test_price_order_diamond_six_cross_mechanism_scenario_matches_master_integration_output",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T23:15:15.227816+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 32 items / 31 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_diamond_six_cross_mechanism_scenario_matches_master_integration_output FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_diamond_six_cross_mechanism_scenario_matches_master_integration_output _\ntests/test_engine.py:1059: in test_price_order_diamond_six_cross_mechanism_scenario_matches_master_integration_output\n    assert result.applied_coupons == [\"CPN-PCT\"]\nE   AssertionError: assert [] == ['CPN-PCT']\nE     \nE     Right contains one more item: 'CPN-PCT'\nE     \nE     Full diff:\nE     + []\nE     - [\nE     -     'CPN-PCT',\nE     - ]\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_diamond_six_cross_mechanism_scenario_matches_master_integration_output\n======================= 1 failed, 31 deselected in 0.03s =======================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T23:16:42.434877+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 32 items / 31 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_diamond_six_cross_mechanism_scenario_matches_master_integration_output PASSED [100%]\n\n======================= 1 passed, 31 deselected in 0.02s =======================\n"
+  },
+  "fail_to_pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "user_story": "US-06",
+  "criterion": "1",
+  "test_name": "test_price_order_coupon_reduction_exceeds_subtotal_clamps_discount_to_subtotal",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T17:07:58.101767+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 8 items / 7 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_coupon_reduction_exceeds_subtotal_clamps_discount_to_subtotal FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_coupon_reduction_exceeds_subtotal_clamps_discount_to_subtotal _\ntests/test_engine.py:82: in test_price_order_coupon_reduction_exceeds_subtotal_clamps_discount_to_subtotal\n    assert result.discount_applied == Decimal(\"10.00\")\nE   AttributeError: 'NoneType' object has no attribute 'discount_applied'\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_coupon_reduction_exceeds_subtotal_clamps_discount_to_subtotal\n======================= 1 failed, 7 deselected in 0.03s ========================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T17:12:47.478763+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 8 items / 7 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_coupon_reduction_exceeds_subtotal_clamps_discount_to_subtotal PASSED [100%]\n\n======================= 1 passed, 7 deselected in 0.01s ========================\n"
+  },
+  "fail_to_pass": true
+}

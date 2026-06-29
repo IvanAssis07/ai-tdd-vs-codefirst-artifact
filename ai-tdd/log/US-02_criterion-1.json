@@ -1,0 +1,18 @@
+{
+  "user_story": "US-02",
+  "criterion": "1",
+  "test_name": "test_validate_order_malformed_delivery_cep_raises",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T16:34:43.541576+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 3 items / 2 deselected / 1 selected\n\ntests/test_validation.py::test_validate_order_malformed_delivery_cep_raises FAILED [100%]\n\n=================================== FAILURES ===================================\n______________ test_validate_order_malformed_delivery_cep_raises _______________\ntests/test_validation.py:69: in test_validate_order_malformed_delivery_cep_raises\n    with pytest.raises(Exception):\nE   Failed: DID NOT RAISE Exception\n=========================== short test summary info ============================\nFAILED tests/test_validation.py::test_validate_order_malformed_delivery_cep_raises\n======================= 1 failed, 2 deselected in 0.02s ========================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T16:35:58.758970+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 3 items / 2 deselected / 1 selected\n\ntests/test_validation.py::test_validate_order_malformed_delivery_cep_raises PASSED [100%]\n\n======================= 1 passed, 2 deselected in 0.02s ========================\n"
+  },
+  "fail_to_pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "user_story": "US-23",
+  "criterion": "1",
+  "test_name": "test_price_order_final_pre_round_between_zero_and_ten_truncates_final_total_to_ten",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T22:54:33.593750+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 29 items / 28 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_final_pre_round_between_zero_and_ten_truncates_final_total_to_ten FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_final_pre_round_between_zero_and_ten_truncates_final_total_to_ten _\ntests/test_engine.py:924: in test_price_order_final_pre_round_between_zero_and_ten_truncates_final_total_to_ten\n    assert result.final_total == Decimal(\"10.00\")\nE   AssertionError: assert Decimal('9.99') == Decimal('10.00')\nE    +  where Decimal('9.99') = PricingResult(final_total=Decimal('9.99'), gross_subtotal=Decimal('9.99'), discount_applied=Decimal('0.00'), shipping_applied=Decimal('0.00'), payment_adjustment=Decimal('0'), points_redeemed=0, points_earned=0, applied_coupons=['CPN-FS'], rejected_coupons=[]).final_total\nE    +  and   Decimal('10.00') = Decimal('10.00')\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_final_pre_round_between_zero_and_ten_truncates_final_total_to_ten\n======================= 1 failed, 28 deselected in 0.03s =======================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T22:55:45.120000+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 29 items / 28 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_final_pre_round_between_zero_and_ten_truncates_final_total_to_ten PASSED [100%]\n\n======================= 1 passed, 28 deselected in 0.02s =======================\n"
+  },
+  "fail_to_pass": true
+}

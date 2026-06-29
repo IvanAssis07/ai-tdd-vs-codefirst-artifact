@@ -1,0 +1,18 @@
+{
+  "user_story": "US-17",
+  "criterion": "1",
+  "test_name": "test_price_order_vip_coupon_gold_tier_customer_reduces_subtotal_by_base_amount",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T19:14:30.024108+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 21 items / 20 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_vip_coupon_gold_tier_customer_reduces_subtotal_by_base_amount FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_vip_coupon_gold_tier_customer_reduces_subtotal_by_base_amount _\ntests/test_engine.py:628: in test_price_order_vip_coupon_gold_tier_customer_reduces_subtotal_by_base_amount\n    assert result.discount_applied == Decimal(\"30.00\")\nE   AssertionError: assert Decimal('0.00') == Decimal('30.00')\nE    +  where Decimal('0.00') = PricingResult(final_total=Decimal('100.00'), gross_subtotal=Decimal('100.00'), discount_applied=Decimal('0.00'), shipping_applied=Decimal('0'), payment_adjustment=Decimal('0'), points_redeemed=0, points_earned=0, applied_coupons=[], rejected_coupons=[]).discount_applied\nE    +  and   Decimal('30.00') = Decimal('30.00')\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_vip_coupon_gold_tier_customer_reduces_subtotal_by_base_amount\n======================= 1 failed, 20 deselected in 0.04s =======================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T19:16:36.123447+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 21 items / 20 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_vip_coupon_gold_tier_customer_reduces_subtotal_by_base_amount PASSED [100%]\n\n======================= 1 passed, 20 deselected in 0.02s =======================\n"
+  },
+  "fail_to_pass": true
+}

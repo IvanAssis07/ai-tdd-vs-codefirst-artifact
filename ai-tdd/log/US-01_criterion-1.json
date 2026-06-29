@@ -1,0 +1,18 @@
+{
+  "user_story": "US-01",
+  "criterion": "1",
+  "test_name": "test_validate_order_empty_cart_raises",
+  "pre_phase": {
+    "exit_code": 2,
+    "passed": false,
+    "timestamp": "2026-06-21T16:16:18.475247+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 0 items / 1 error\n\n==================================== ERRORS ====================================\n__________________ ERROR collecting tests/test_validation.py ___________________\nImportError while importing test module '/repo/tests/test_validation.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests/test_validation.py:3: in <module>\n    from src.models import (\nE   ModuleNotFoundError: No module named 'src.models'\n=========================== short test summary info ============================\nERROR tests/test_validation.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n=============================== 1 error in 0.09s ===============================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T16:19:07.618266+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 1 item\n\ntests/test_validation.py::test_validate_order_empty_cart_raises PASSED   [100%]\n\n============================== 1 passed in 0.01s ===============================\n"
+  },
+  "fail_to_pass": true
+}

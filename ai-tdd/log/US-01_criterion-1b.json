@@ -1,0 +1,18 @@
+{
+  "user_story": "US-01",
+  "criterion": "1b",
+  "test_name": "test_price_order_empty_cart_does_not_return_pricing_result",
+  "pre_phase": {
+    "exit_code": 2,
+    "passed": false,
+    "timestamp": "2026-06-21T16:20:28.969220+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 1 item / 1 error / 1 deselected / 0 selected\n\n==================================== ERRORS ====================================\n____________________ ERROR collecting tests/test_engine.py _____________________\nImportError while importing test module '/repo/tests/test_engine.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/usr/lib/python3.10/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests/test_engine.py:3: in <module>\n    from src.engine import price_order\nE   ModuleNotFoundError: No module named 'src.engine'\n=========================== short test summary info ============================\nERROR tests/test_engine.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n======================== 1 deselected, 1 error in 0.10s ========================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T16:21:33.806668+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 2 items / 1 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_empty_cart_does_not_return_pricing_result PASSED [100%]\n\n======================= 1 passed, 1 deselected in 0.01s ========================\n"
+  },
+  "fail_to_pass": true
+}

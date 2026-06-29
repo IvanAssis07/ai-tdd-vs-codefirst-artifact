@@ -1,0 +1,18 @@
+{
+  "user_story": "US-15",
+  "criterion": "1",
+  "test_name": "test_price_order_category_coupon_with_matching_item_reduces_subtotal_by_percent_of_matching_items_post_promo_total",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T18:55:56.568822+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 17 items / 16 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_category_coupon_with_matching_item_reduces_subtotal_by_percent_of_matching_items_post_promo_total FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_category_coupon_with_matching_item_reduces_subtotal_by_percent_of_matching_items_post_promo_total _\ntests/test_engine.py:470: in test_price_order_category_coupon_with_matching_item_reduces_subtotal_by_percent_of_matching_items_post_promo_total\n    assert result.discount_applied == Decimal(\"50.00\")\nE   AssertionError: assert Decimal('30.00') == Decimal('50.00')\nE    +  where Decimal('30.00') = PricingResult(final_total=Decimal('270.00'), gross_subtotal=Decimal('300.00'), discount_applied=Decimal('30.00'), shipping_applied=Decimal('0'), payment_adjustment=Decimal('0'), points_redeemed=0, points_earned=0, applied_coupons=['CPN-FV'], rejected_coupons=[]).discount_applied\nE    +  and   Decimal('50.00') = Decimal('50.00')\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_category_coupon_with_matching_item_reduces_subtotal_by_percent_of_matching_items_post_promo_total\n======================= 1 failed, 16 deselected in 0.03s =======================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T18:57:51.383677+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 17 items / 16 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_category_coupon_with_matching_item_reduces_subtotal_by_percent_of_matching_items_post_promo_total PASSED [100%]\n\n======================= 1 passed, 16 deselected in 0.02s =======================\n"
+  },
+  "fail_to_pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "user_story": "US-21",
+  "criterion": "1",
+  "test_name": "test_price_order_diamond_tier_with_free_shipping_coupon_rejects_coupon_with_shipping_free_redundant",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T19:54:56.120019+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 27 items / 26 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_diamond_tier_with_free_shipping_coupon_rejects_coupon_with_shipping_free_redundant FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_diamond_tier_with_free_shipping_coupon_rejects_coupon_with_shipping_free_redundant _\ntests/test_engine.py:850: in test_price_order_diamond_tier_with_free_shipping_coupon_rejects_coupon_with_shipping_free_redundant\n    assert result.shipping_applied == Decimal(\"0.00\")\nE   AssertionError: assert Decimal('10.000') == Decimal('0.00')\nE    +  where Decimal('10.000') = PricingResult(final_total=Decimal('60.000'), gross_subtotal=Decimal('50.00'), discount_applied=Decimal('0.00'), shipping_applied=Decimal('10.000'), payment_adjustment=Decimal('0'), points_redeemed=0, points_earned=0, applied_coupons=['CPN-FS'], rejected_coupons=[]).shipping_applied\nE    +  and   Decimal('0.00') = Decimal('0.00')\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_diamond_tier_with_free_shipping_coupon_rejects_coupon_with_shipping_free_redundant\n======================= 1 failed, 26 deselected in 0.04s =======================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T19:59:55.262164+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 27 items / 26 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_diamond_tier_with_free_shipping_coupon_rejects_coupon_with_shipping_free_redundant PASSED [100%]\n\n======================= 1 passed, 26 deselected in 0.02s =======================\n"
+  },
+  "fail_to_pass": true
+}

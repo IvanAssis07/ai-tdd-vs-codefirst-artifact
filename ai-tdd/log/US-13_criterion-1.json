@@ -1,0 +1,18 @@
+{
+  "user_story": "US-13",
+  "criterion": "1",
+  "test_name": "test_price_order_diamond_tier_percentage_and_fixed_value_coupons_rejects_fixed_value_with_diamond_exclusivity",
+  "pre_phase": {
+    "exit_code": 1,
+    "passed": false,
+    "timestamp": "2026-06-21T18:36:54.565950+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 16 items / 15 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_diamond_tier_percentage_and_fixed_value_coupons_rejects_fixed_value_with_diamond_exclusivity FAILED [100%]\n\n=================================== FAILURES ===================================\n_ test_price_order_diamond_tier_percentage_and_fixed_value_coupons_rejects_fixed_value_with_diamond_exclusivity _\ntests/test_engine.py:415: in test_price_order_diamond_tier_percentage_and_fixed_value_coupons_rejects_fixed_value_with_diamond_exclusivity\n    assert result.rejected_coupons == [\nE   AssertionError: assert [] == [RejectedCoup...XCLUSIVITY'>)]\nE     \nE     Right contains one more item: RejectedCoupon(coupon_id='CPN-FV', reason=<RejectionReason.DIAMOND_EXCLUSIVITY: 'DIAMOND_EXCLUSIVITY'>)\nE     \nE     Full diff:\nE     + []\nE     - [\nE     -     RejectedCoupon(...\nE     \nE     ...Full output truncated (4 lines hidden), use '-vv' to show\n=========================== short test summary info ============================\nFAILED tests/test_engine.py::test_price_order_diamond_tier_percentage_and_fixed_value_coupons_rejects_fixed_value_with_diamond_exclusivity\n======================= 1 failed, 15 deselected in 0.10s =======================\n"
+  },
+  "post_phase": {
+    "exit_code": 0,
+    "passed": true,
+    "timestamp": "2026-06-21T18:39:43.736956+00:00",
+    "output": "============================= test session starts ==============================\nplatform linux -- Python 3.10.12, pytest-9.1.0, pluggy-1.6.0 -- /repo/.venv/bin/python\ncachedir: .pytest_cache\nrootdir: /repo\nconfigfile: setup.cfg\nplugins: cov-7.1.0\ncollecting ... collected 16 items / 15 deselected / 1 selected\n\ntests/test_engine.py::test_price_order_diamond_tier_percentage_and_fixed_value_coupons_rejects_fixed_value_with_diamond_exclusivity PASSED [100%]\n\n======================= 1 passed, 15 deselected in 0.02s =======================\n"
+  },
+  "fail_to_pass": true
+}
